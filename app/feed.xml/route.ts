@@ -6,6 +6,13 @@ const BASE_URL = 'https://www.nostalgic-studio.co.za'
 
 const posts = [
   {
+    slug: 'google-ranking-drop-recovery',
+    title: 'How to Recover From a Google Ranking Drop: Diagnose First, Then Fix',
+    description: 'Confirm the drop, tell a penalty from an algorithm update, and recover. Honest steps and honest odds from a Johannesburg studio that lived through a demotion.',
+    date: '2026-12-19',
+    category: 'SEO',
+  },
+  {
     slug: 'social-media-strategy-south-african-businesses',
     title: 'Social Media Strategy for South African Businesses (2026)',
     description: 'Stop wasting money on social media. Learn the most effective social media strategies for South African businesses in 2026. WhatsApp, TikTok, and LinkedIn insights.',

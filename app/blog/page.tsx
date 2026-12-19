@@ -35,6 +35,15 @@ export const metadata: Metadata = {
 
 const posts = [
   {
+    slug: 'google-ranking-drop-recovery',
+    title: 'How to Recover From a Google Ranking Drop: Diagnose First, Then Fix',
+    excerpt:
+      'Confirm the drop, tell a penalty from an algorithm update, and recover. Honest steps and honest odds from a Johannesburg studio that lived through a demotion.',
+    readTime: '8 min read',
+    date: '2026-12-19',
+    category: 'SEO',
+  },
+  {
     slug: 'social-media-strategy-south-african-businesses',
     title: 'Social Media Strategy for South African Businesses (2026)',
     excerpt:

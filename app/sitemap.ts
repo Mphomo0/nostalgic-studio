@@ -68,6 +68,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }))
 
   const blogPages: MetadataRoute.Sitemap = [
+    'google-ranking-drop-recovery',
     'what-is-nextjs-seo-2026',
     'website-cost-south-africa-2026',
     '10-signs-business-needs-website-redesign',
@@ -81,7 +82,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     'web-design-cost-south-africa-2026-guide',
   ].map((slug) => ({
     url: `${BASE_URL}/blog/${slug}`,
-    lastModified: d(slug === 'social-media-strategy-south-african-businesses' ? '2026-07-21' : '2026-10-12'),
+    lastModified: d(
+      slug === 'google-ranking-drop-recovery'
+        ? '2026-12-19'
+        : slug === 'social-media-strategy-south-african-businesses'
+          ? '2026-07-21'
+          : '2026-10-12',
+    ),
     changeFrequency: 'monthly' as const,
     priority: 0.7,
   }))
