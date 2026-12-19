@@ -42,19 +42,32 @@ const faqs = [
   {
     question: 'How long does it take for local SEO to work?',
     answer:
-      'Typically, you will see initial results in 3–6 months. However, for highly competitive areas like "Web Design Johannesburg," it can take 6–12 months of consistent optimization to reach the top 3 positions.',
+      'It depends on how competitive your area is, and Google gives no guarantee about timing. In our experience it takes months, not weeks, and the busiest searches, like "web design Johannesburg," take the longest.',
   },
   {
     question: 'Is Google Business Profile free?',
     answer:
-      'Yes, creating a Google Business Profile is completely free. However, optimizing it and maintaining high rankings through updates, reviews, and local content often requires professional management.',
+      'Yes, creating one is free, as long as you have a real location customers can visit or you travel to customers. Optimising it and keeping the reviews coming is where a professional can save you time.',
   },
   {
     question: 'What are local citations?',
     answer:
-      'Local citations are mentions of your business\'s Name, Address, and Phone number (NAP) on other websites like directories, social media, and local news sites. Consistent NAP data is a key ranking factor.',
+      "Local citations are mentions of your business's name, address and phone number on other websites, such as directories, social profiles and local news sites. Keep them identical everywhere so they point clearly to one business.",
+  },
+  {
+    question: 'Can I use my home address on Google Business Profile?',
+    answer:
+      "If you travel to customers, you can set a service area and hide your address, as Google's guidelines allow. If you don't see customers at home, don't list it as a storefront.",
+  },
+  {
+    question: 'Can I give customers a discount for leaving a review?',
+    answer:
+      'No. Google says offering free or discounted goods or services in exchange for reviews is strictly prohibited. Ask politely and reply to every review instead.',
   },
 ]
+
+const ext = 'text-primary hover:underline'
+const link = 'text-primary hover:underline'
 
 export default function LocalSEOArticle() {
   const schema = articleSchema({
@@ -62,8 +75,8 @@ export default function LocalSEOArticle() {
     headline: 'What is Local SEO? A Guide for South African Businesses (2026)',
     description: 'Master local search engine optimization to attract more customers in your specific South African city or suburb.',
     datePublished: '2026-05-13',
-    dateModified: '2026-06-13',
-    wordCount: 1600,
+    dateModified: '2026-12-19',
+    wordCount: 1800,
     articleSection: 'SEO',
   })
 
@@ -100,84 +113,230 @@ export default function LocalSEOArticle() {
             What is Local SEO? A Guide for South African Businesses
           </h1>
           <p className="text-xl text-muted-foreground leading-relaxed">
-            If your customers are in Johannesburg, <Link href="/locations/pretoria" className="text-primary hover:underline">Pretoria</Link>, or <Link href="/locations/south-africa" className="text-primary hover:underline">anywhere else in South Africa</Link>, general SEO isn&apos;t enough.
-            You need Local SEO to ensure your business appears when people search for &quot;services near me.&quot;
+            <strong className="text-foreground">TL;DR:</strong> Local SEO is how your business shows up when someone nearby searches for what you sell.
+            It rests on three jobs: a well-kept Google Business Profile, a website that says clearly where you work, and trust from reviews and other sites.
+            Google ranks local results on relevance, distance and prominence, and nobody can pay for a better spot.
+            Start with your profile, because everything else leans on it.
           </p>
         </header>
 
         <AboutThisPage
-          summary="Local SEO helps South African businesses appear in Google's Map Pack — the top 3 results for searches like 'web design Johannesburg'. This guide covers the three pillars: Google Business Profile optimisation, on-page local optimisation, and building local citations. Results typically take 3–6 months."
-          covers={['Local SEO', 'Google Business Profile', 'Google Maps', 'Johannesburg', 'Local Citations', 'Map Pack']}
-          lastUpdated="May 2026"
+          summary="Local SEO helps South African businesses appear in Google's Map Pack, the top local listings for searches like 'web design Johannesburg'. Google ranks local results on relevance, distance and prominence. This guide covers the three pillars: your Google Business Profile, your website's local signals, and the reviews, citations and links that build trust, plus how to rank in Google Maps and what to do in Johannesburg."
+          covers={['Local SEO', 'Google Business Profile', 'Google Maps', 'Johannesburg', 'Local Citations', 'Map Pack', 'Reviews']}
+          lastUpdated="December 2026"
         />
 
         <KeyTakeaways
           takeaways={[
-            { point: '46% of all Google searches have local intent', detail: "If you're not in the Map Pack, you're invisible to nearly half of all potential customers searching in your area" },
-            { point: 'Google Business Profile is the strongest single local ranking signal', detail: 'Businesses with 50+ reviews and regular posts rank significantly higher in the Map Pack than competitors' },
-            { point: 'NAP consistency across all platforms is non-negotiable', detail: 'Name, Address, and Phone must be identical on your website, GBP, directories, and social media profiles' },
-            { point: 'SA local citations on Brabys, Hotfrog, and Yellow Pages build local authority', detail: 'Each citation confirms to Google that your business is legitimate and physically present in your area' },
+            { point: 'Google ranks local results on relevance, distance and prominence', detail: "You can't pay for a better local ranking, so the work is a complete profile, clear location signals and real reviews" },
+            { point: 'Your Google Business Profile must match your real-world business', detail: 'Use your real name with no keyword stuffing and an accurate address, or hide it and set a service area. Breaking the guidelines can get you suspended' },
+            { point: 'Reviews and links feed prominence, but never pay for a review', detail: 'Ask customers for reviews and reply to them. Offering a discount in exchange for a review is strictly prohibited by Google' },
+            { point: 'A suburb page only helps if you really serve that area', detail: 'Templated near-duplicate location pages risk demotion. One honest page beats five clones' },
           ]}
         />
 
         <div className="prose prose-lg max-w-none text-foreground [&_h2]:text-2xl [&_h2]:font-bold [&_h2]:mt-12 [&_h2]:mb-4 [&_p]:text-muted-foreground [&_p]:leading-relaxed [&_p]:mb-4">
-          
-          <h2>The Definition of Local SEO</h2>
-          <p>
-            Local SEO is the practice of optimizing your online presence to attract more business from 
-            relevant local searches. These searches take place on Google and other search engines, 
-            but critically, they often trigger the &quot;Map Pack&quot; — the top three local business listings 
-            on the search results page.
-          </p>
-          
-          <CitationBlock
-            stat="46%"
-            context="of all Google searches have 'local intent,' meaning the user is looking for information or services within their immediate vicinity."
-            source="Google Search Statistics (2025)"
-          />
 
-          <h2>Why Local SEO Matters in South Africa</h2>
           <p>
-            In South Africa, mobile penetration is exceptionally high. Most people search for services 
-            on their smartphones while on the go. If your &quot;<Link href="/locations/sandton" className="text-primary hover:underline">Web Design Sandton</Link>&quot; page isn&apos;t optimized,
-            you&apos;re handing customers to your competitors on a silver platter.
+            If your customers are in Johannesburg, <Link href="/locations/pretoria" className={link}>Pretoria</Link>, or <Link href="/locations/south-africa" className={link}>anywhere else in South Africa</Link>, general SEO isn&apos;t enough.
+            You need local SEO to make sure your business appears when people search for &quot;services near me.&quot;
           </p>
 
-          <h2>The 3 Pillars of Local SEO Success</h2>
-          <h3>1. Google Business Profile (GBP)</h3>
+          <h2>What is local SEO?</h2>
           <p>
-            Your GBP is your digital storefront. It needs high-quality photos, accurate opening hours, 
-            and most importantly, consistent reviews. Encourage your happy customers in Johannesburg 
-             to leave feedback — it&apos;s the strongest signal for local rankings.
+            Local SEO is the practice of making your business show up when people nearby search for what you sell.
+            It targets searches like &quot;web design Johannesburg&quot; or &quot;plumber near me&quot;, where Google answers with a map and a short list of local businesses, the Map Pack.
+          </p>
+          <p>
+            Those top three listings are the prize. Google decides who gets in using signals it describes on its own{' '}
+            <a href="https://support.google.com/business/answer/7091" className={ext} target="_blank" rel="noopener noreferrer">local ranking help page</a>,
+            and we&apos;ll walk through them below. The good news is that most of them are things you control.
           </p>
 
-          <h3>2. On-Page Local Optimization</h3>
+          <h2>How is local SEO different from regular SEO?</h2>
           <p>
-            This involves including your city and suburb names naturally in your content, titles, and 
-            meta descriptions. Using structured data (JSON-LD) to tell search engines exactly where 
-            you are located and what areas you serve is non-negotiable in 2026. We apply this on our location pages for <Link href="/locations/fourways" className="text-primary hover:underline">Fourways</Link>, <Link href="/locations/randburg" className="text-primary hover:underline">Randburg</Link>, <Link href="/locations/roodepoort" className="text-primary hover:underline">Roodepoort</Link> and <Link href="/locations/centurion" className="text-primary hover:underline">Centurion</Link>.
+            Regular SEO tries to rank a page for a topic, wherever the searcher is. Local SEO tries to put your business in front of people close to it,
+            so it adds your location, your Google Business Profile and your reviews to the mix.
+          </p>
+          <p>
+            Google says local results are{' '}
+            <a href="https://support.google.com/business/answer/7091" className={ext} target="_blank" rel="noopener noreferrer">mainly driven by relevance, distance and prominence</a>.
+            Relevance and prominence are yours to improve. Distance isn&apos;t: if a competitor is two suburbs closer to the searcher, you can&apos;t out-write that.
+            That&apos;s why local SEO is about being the obvious choice in your own patch, not about beating everyone everywhere.
           </p>
 
-          <h3>3. Local Citations and Backlinks</h3>
+          <h2>Why does local SEO matter in South Africa?</h2>
           <p>
-            Getting mentioned on South African directories like Brabys, Hotfrog, or local news sites 
-            builds your &quot;Local Authority.&quot; These citations confirm to Google that your business is 
-            legitimate and physically present in the area you claim.
+            Because when someone nearby searches for what you sell, they&apos;re usually ready to act.
+            If you&apos;re not in the local results, you&apos;re handing those customers to your competitors on a silver platter.
+          </p>
+          <p>
+            Google&apos;s own research shows how fast that intent turns into action. A 2016 diary study of 1,000 US smartphone users, published by Google as{' '}
+            <a href="https://www.thinkwithgoogle.com/_qs/documents/620/mobile-search-trends-consumers-to-stores.pdf" className={ext} target="_blank" rel="noopener noreferrer">a Think with Google datasheet</a>,
+            found that 76% of people who search on their smartphone for something nearby visit a business within a day.
+            That study is a decade old and American, so treat it as a direction, not a South African fact.
+            The point still stands: people searching for something nearby are close to buying.
           </p>
 
           <CitationBlock
             stat="76%"
-            context="of people who search on their smartphone for something nearby visit a business within a day."
-            source="Think with Google"
+            context="of people who searched on a smartphone for something nearby visited a business within a day (US smartphone users, 2016)."
+            source="Google/Purchased Digital Diary, May 2016, via Think with Google"
           />
 
-          <h2>Conclusion</h2>
+          <h2>What are the 3 pillars of local SEO?</h2>
           <p>
-            Local SEO is the most cost-effective way for small businesses in South Africa to compete 
-            with larger national brands. By winning the local search battle, you capture high-intent 
-            leads right when they are ready to buy. Industry-specific guidance is available too, for example our <Link href="/services/seo-for-construction-companies" className="text-primary hover:underline">SEO for construction companies</Link> service, and our <Link href="/services/seo-pricing" className="text-primary hover:underline">SEO pricing</Link> page lists what each package costs.
+            Local SEO rests on three pillars: your Google Business Profile, your website&apos;s local signals, and the trust you earn from reviews, citations and links.
+            Skip one and the other two have to work harder for less.
           </p>
-          
+          <p>
+            Work through them in this order, because each one feeds the next. A good profile sends people to a clear website,
+            and a clear website gives other sites something worth linking to.
+          </p>
+
+          <h3>How do I set up and optimise my Google Business Profile?</h3>
+          <p>
+            Claim your profile, fill in every field accurately, and keep it matching your real-world business.
+            Your Google Business Profile is your digital storefront, and for most local searches it&apos;s the first thing people see.
+          </p>
+          <p>
+            Google&apos;s{' '}
+            <a href="https://support.google.com/business/answer/3038177" className={ext} target="_blank" rel="noopener noreferrer">Business Profile guidelines</a>{' '}
+            are strict, and breaking them can get you suspended. Your name must match the name customers actually see on your storefront, website and stationery,
+            with no taglines or keywords stuffed in. Your address must be a real one, not a P.O. box, and a business that travels to customers should set a service area and hide its address.
+            Google also says a{' '}
+            <a href="https://support.google.com/business/answer/7091" className={ext} target="_blank" rel="noopener noreferrer">complete, detailed profile helps it match you to searches</a>,
+            so a half-finished profile costs you rankings.
+          </p>
+
+          <div className="my-8 overflow-x-auto">
+            <table className="w-full text-left border-collapse border border-border">
+              <thead>
+                <tr className="bg-primary/5">
+                  <th className="p-4 border border-border font-bold">Profile field</th>
+                  <th className="p-4 border border-border font-bold">What to do</th>
+                  <th className="p-4 border border-border font-bold">Why it matters</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td className="p-4 border border-border">Business name</td>
+                  <td className="p-4 border border-border">Use your real-world name only, with no keywords or taglines</td>
+                  <td className="p-4 border border-border">Extra words in the name can get you suspended</td>
+                </tr>
+                <tr className="bg-card">
+                  <td className="p-4 border border-border">Address</td>
+                  <td className="p-4 border border-border">Use your real address, or hide it and set a service area if you travel to customers</td>
+                  <td className="p-4 border border-border">A P.O. box or virtual office isn&apos;t eligible</td>
+                </tr>
+                <tr>
+                  <td className="p-4 border border-border">Service area</td>
+                  <td className="p-4 border border-border">Stay within roughly two hours&apos; driving of your base</td>
+                  <td className="p-4 border border-border">Google&apos;s guideline for service-area businesses</td>
+                </tr>
+                <tr className="bg-card">
+                  <td className="p-4 border border-border">Details and hours</td>
+                  <td className="p-4 border border-border">Fill in every field and keep hours accurate</td>
+                  <td className="p-4 border border-border">A complete profile helps Google match you to searches</td>
+                </tr>
+                <tr>
+                  <td className="p-4 border border-border">Reviews</td>
+                  <td className="p-4 border border-border">Ask for them and reply to the ones you get</td>
+                  <td className="p-4 border border-border">Reviews and ratings feed prominence</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p>
+            We learned a small lesson here the hard way. For a while, the link to our own Google Business Profile on our website didn&apos;t take people to the profile itself.
+            We fixed it in August 2026 and checked that it now opens the real profile, with its reviews, opening hours and Google Posts.
+            It sounds minor, but a broken link to your own storefront is the kind of thing you only spot when you click through yourself.
+          </p>
+
+          <h3>How do I optimise my website for local search?</h3>
+          <p>
+            Say where you work in plain words: your city and suburbs in titles, headings and body copy, plus LocalBusiness markup that spells out your name, address and phone number.
+            Then make all of it match your profile exactly.
+          </p>
+          <p>
+            Google&apos;s{' '}
+            <a href="https://developers.google.com/search/docs/appearance/structured-data/local-business" className={ext} target="_blank" rel="noopener noreferrer">LocalBusiness structured data guide</a>{' '}
+            lists name and address as required, and recommends your telephone, URL, opening hours and geo coordinates.
+            It also says that review and rating markup is recommended only for sites that collect reviews of other local businesses, so don&apos;t mark up your own star rating.
+            Google adds that it doesn&apos;t guarantee any of this will show up in results.
+          </p>
+          <p>
+            Using structured data to tell search engines where you are and what areas you serve is non-negotiable in 2026.
+            We apply it on our location pages for <Link href="/locations/fourways" className={link}>Fourways</Link>, <Link href="/locations/randburg" className={link}>Randburg</Link>, <Link href="/locations/roodepoort" className={link}>Roodepoort</Link> and <Link href="/locations/centurion" className={link}>Centurion</Link>,
+            and we only claim what we can back up.
+          </p>
+
+          <h3>Do local citations and backlinks still matter?</h3>
+          <p>
+            Yes, but mostly the kind that come from real businesses and real publications.
+            Listings on Brabys, Hotfrog or Yellow Pages give you a consistent public record, and links from sites that actually know you feed the part of ranking Google calls prominence.
+          </p>
+          <p>
+            Google&apos;s help page says prominence is based partly on{' '}
+            <a href="https://support.google.com/business/answer/7091" className={ext} target="_blank" rel="noopener noreferrer">the number of websites linking to your business and your reviews</a>.
+            It doesn&apos;t publish a list of directories that move rankings, so we treat South African directories as tidy housekeeping, not a magic lever.
+            Keep your name, address and phone number identical everywhere, and move on.
+          </p>
+          <p>
+            We also made a mistake here. We assumed that listings on agency directories like Clutch and DesignRush would pass link authority to our site.
+            In our experience they don&apos;t: their outbound links route through tracking redirects or carry a nofollow tag.
+            They&apos;re still worth having for reviews and brand mentions, but they didn&apos;t move our link profile.
+            The links that count come from clients and publications that vouch for you for their own reasons.
+          </p>
+
+          <h2>How do I rank in Google Maps?</h2>
+          <p>
+            Match what people search for, be close enough to them, and be well known.
+            Google says local results are mainly driven by relevance, distance and prominence, and you can&apos;t pay for a better local ranking.
+          </p>
+          <p>
+            That last point comes straight from Google&apos;s{' '}
+            <a href="https://support.google.com/business/answer/7091" className={ext} target="_blank" rel="noopener noreferrer">local ranking help page</a>,
+            which also says that more reviews and positive ratings can help your local ranking. It gives no magic number of reviews, so be wary of anyone who promises one.
+            What you can do is ask. Google lets you{' '}
+            <a href="https://support.google.com/business/answer/3474122" className={ext} target="_blank" rel="noopener noreferrer">remind customers to leave a review</a>,
+            including with a link or QR code, and encourages you to reply to them.
+            What it strictly prohibits is offering a discount or freebie in exchange for a review.
+          </p>
+          <p>
+            Reviews are our biggest open lever. Our competitors carry far more of them than we do, including on Clutch and Sortlist.
+            So we&apos;re doing the plain thing: asking the clients behind our case studies for honest reviews, and replying to the ones we get.
+          </p>
+
+          <h2>What does local SEO look like in Johannesburg?</h2>
+          <p>
+            It looks like being specific about where you really work. Johannesburg is crowded, so a page that names a suburb only helps if you actually serve it and have something real to say about it.
+          </p>
+          <p>
+            We&apos;re based in Jozi, and we&apos;ve learned this on our own site. We once had templated suburb pages that were mostly the same text with a different place name swapped in.
+            Google&apos;s{' '}
+            <a href="https://developers.google.com/search/docs/essentials/spam-policies" className={ext} target="_blank" rel="noopener noreferrer">spam policies</a>{' '}
+            describe scaled content abuse as creating many pages mainly to rank, with little value for users, and our pages were demoted.
+            We merged the pages for areas we don&apos;t serve in person into one stronger <Link href="/locations/south-africa" className={link}>page for the rest of South Africa</Link>,
+            and cut the copy-and-paste boilerplate from the suburb pages we kept, like <Link href="/locations/sandton" className={link}>Sandton</Link>.
+          </p>
+          <p>
+            If you serve Gauteng, write about the places you actually work, with their real details: the clients you&apos;ve helped there, the landmarks and the customers&apos; real questions.
+            One honest page beats five clones. We&apos;re still earning our place in these results, and we&apos;d rather tell you that than pretend we&apos;re already top three.
+          </p>
+
+          <h2>Where should you start?</h2>
+          <p>
+            Start with your Google Business Profile, then tidy your website&apos;s local signals, then work on reviews.
+            Local SEO is where a small South African business gets a fairer fight against a big national brand.
+          </p>
+          <p>
+            If your customers are in a specific industry, there&apos;s tailored guidance too, like our{' '}
+            <Link href="/services/seo-for-construction-companies" className={link}>SEO for construction companies</Link> service,
+            and our <Link href="/services/seo-pricing" className={link}>SEO pricing</Link> page lists what each package costs.
+          </p>
+
           <p>
             <Link href="/services/seo-services-johannesburg" className="text-primary font-medium hover:underline">
               Need help dominating local search? Explore our SEO services →
@@ -192,6 +351,7 @@ export default function LocalSEOArticle() {
           <ul className="space-y-2 list-disc list-inside text-muted-foreground">
             <li><Link href="/blog/how-to-choose-web-design-company-johannesburg" className="text-primary hover:underline">How to Choose a Web Design Company in Johannesburg (2026 Guide)</Link></li>
             <li><Link href="/blog/website-cost-south-africa-2026" className="text-primary hover:underline">Website Cost South Africa 2026: What to Budget for Your Website</Link></li>
+            <li><Link href="/blog/google-ranking-drop-recovery" className="text-primary hover:underline">How to Recover From a Google Ranking Drop: Diagnose First, Then Fix</Link></li>
           </ul>
         </section>
 
