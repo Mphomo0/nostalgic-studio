@@ -111,6 +111,22 @@ const contactSchemas = [
       'Contact Nostalgic Studio for web design, SEO, website refreshes, branding, and digital marketing in Johannesburg and across South Africa.',
     isPartOf: { '@id': 'https://www.nostalgic-studio.co.za/#website' },
     publisher: { '@id': 'https://www.nostalgic-studio.co.za/#organization' },
+    // Gives an agent that cannot complete the captcha-gated form a direct route
+    // to the studio. Details mirror the visible phone number and the
+    // organisation schema in app/layout.tsx.
+    mainEntity: {
+      '@type': 'Organization',
+      '@id': 'https://www.nostalgic-studio.co.za/#organization',
+      name: 'Nostalgic Studio',
+      contactPoint: {
+        '@type': 'ContactPoint',
+        contactType: 'sales',
+        telephone: '+27-82-448-3273',
+        email: 'info@nostalgic-studio.co.za',
+        areaServed: 'ZA',
+        availableLanguage: 'English',
+      },
+    },
   },
   breadcrumbSchema([
     { name: 'Home', url: '/' },
