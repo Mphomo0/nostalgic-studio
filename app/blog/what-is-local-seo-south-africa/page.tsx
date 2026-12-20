@@ -352,6 +352,7 @@ export default function LocalSEOArticle() {
             <li><Link href="/blog/how-to-choose-web-design-company-johannesburg" className="text-primary hover:underline">How to Choose a Web Design Company in Johannesburg (2026 Guide)</Link></li>
             <li><Link href="/blog/website-cost-south-africa-2026" className="text-primary hover:underline">Website Cost South Africa 2026: What to Budget for Your Website</Link></li>
             <li><Link href="/blog/google-ranking-drop-recovery" className="text-primary hover:underline">How to Recover From a Google Ranking Drop: Diagnose First, Then Fix</Link></li>
+            <li><Link href="/blog/what-is-generative-engine-optimization" className="text-primary hover:underline">What is Generative Engine Optimization (GEO)?</Link></li>
           </ul>
         </section>
 

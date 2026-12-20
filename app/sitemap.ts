@@ -83,7 +83,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ].map((slug) => ({
     url: `${BASE_URL}/blog/${slug}`,
     lastModified: d(
-      slug === 'google-ranking-drop-recovery'
+      slug === 'google-ranking-drop-recovery' || slug === 'what-is-generative-engine-optimization'
         ? '2026-12-19'
         : slug === 'social-media-strategy-south-african-businesses'
           ? '2026-07-21'
