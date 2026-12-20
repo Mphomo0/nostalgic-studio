@@ -311,7 +311,7 @@ export default function GeoGuidePage() {
           <p>
             ChatGPT told the same story from a different side. When the audit put the same search to ChatGPT, it named six studios.
             We weren&apos;t one of them, and neither were the two competitors in the table. Every studio it did name had between 19 and 112 Google reviews.
-            We had 8. For local recommendations, reviews and a complete Google Business Profile seem to carry real weight, so that&apos;s where our own effort is going now.
+            We had 10. For local recommendations, reviews and a complete Google Business Profile seem to carry real weight, so that&apos;s where our own effort is going now.
           </p>
           <p>
             One more lesson, for anyone reading their Search Console data. Our reports show impressions for oddly specific AI-search phrases,
