@@ -60,6 +60,14 @@ const nextConfig: NextConfig = {
         destination: '/locations/south-africa',
         permanent: true,
       },
+      // Short link for review requests (WhatsApp, email, invoices). Temporary
+      // so we can repoint it if the Business Profile place id ever changes.
+      {
+        source: '/review',
+        destination:
+          'https://search.google.com/local/writereview?placeid=ChIJWQa4BqBulR4Rk23uws5pD5k',
+        permanent: false,
+      },
     ]
   },
   experimental: {
