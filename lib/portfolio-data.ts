@@ -229,7 +229,7 @@ export const projects: Project[] = [
     description:
       'Bidco Trucks is a Pretoria dealer of quality used trucks, trailers, and plant equipment, with a website featuring inventory, listings, and inquiries.',
     image: '/images/projects/bidco.webp',
-    liveUrl: '#',
+    liveUrl: 'https://www.bidcotrucks.co.za',
     slug: 'bidco-trucks',
     challenge:
       'Bidco Trucks serves clients across Africa and needed a website that could handle large inventory volumes, international enquiries, and showcase their extensive range of trucks, trailers, and plant equipment.',
