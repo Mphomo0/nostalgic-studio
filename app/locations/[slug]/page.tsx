@@ -163,6 +163,17 @@ export default async function LocationPage({ params }: { params: Promise<{ slug:
                 <p className="text-lg text-muted-foreground leading-relaxed">
                   {loc.uniqueContent}
                 </p>
+                <p className="text-lg text-muted-foreground leading-relaxed mt-4">
+                  Packages, pricing and turnaround times are the same across
+                  Gauteng. See them on our{' '}
+                  <Link
+                    href="/services/web-design-johannesburg"
+                    className="text-primary underline underline-offset-4"
+                  >
+                    web design in Johannesburg
+                  </Link>{' '}
+                  page.
+                </p>
               </div>
               <div className="bg-card border rounded-xl p-8">
                 <h3 className="text-xl font-semibold mb-4">Quick Facts</h3>

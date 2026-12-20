@@ -28,7 +28,7 @@ import { WEBSITE_PRICE_RANGE } from '@/lib/pricing-data'
 export const metadata: Metadata = {
   title: 'Web Design Johannesburg | From R3,500',
   description:
-    'Need web design in Johannesburg? Nostalgic Studio builds fast, mobile-friendly, SEO-ready websites for small businesses, startups, and service companies.',
+    'Web design in Johannesburg from R3,500. Fast, mobile-first, SEO-ready websites for small businesses, built in Midrand. 13+ years, 70+ projects delivered.',
   keywords: [
     'Web Design Johannesburg',
     'Website Design Johannesburg',
@@ -58,7 +58,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Web Design Johannesburg | From R3,500',
     description:
-      'Need web design in Johannesburg? Nostalgic Studio builds fast, mobile-friendly, SEO-ready websites for small businesses, startups, and service companies.',
+      'Web design in Johannesburg from R3,500. Fast, mobile-first, SEO-ready websites for small businesses, built in Midrand. 13+ years, 70+ projects delivered.',
     url: 'https://www.nostalgic-studio.co.za/services/web-design-johannesburg',
     siteName: 'Nostalgic Studio',
     type: 'website',
@@ -78,7 +78,7 @@ export const metadata: Metadata = {
     creator: '@studionostalgic',
     title: 'Web Design Johannesburg | From R3,500',
     description:
-      'Need web design in Johannesburg? Nostalgic Studio builds fast, mobile-friendly, SEO-ready websites for small businesses, startups, and service companies.',
+      'Web design in Johannesburg from R3,500. Fast, mobile-first, SEO-ready websites for small businesses, built in Midrand. 13+ years, 70+ projects delivered.',
     images: ['https://www.nostalgic-studio.co.za/images/og-image.jpg'],
   },
 }

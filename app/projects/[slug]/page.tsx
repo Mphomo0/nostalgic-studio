@@ -419,6 +419,29 @@ export default async function ProjectDetailPage({
                 only look beautiful but also deliver measurable results and stay
                 visible in an increasingly competitive digital landscape.
               </p>
+              {project.category === 'SEO & Digital Marketing' ? (
+                <p className="mt-6">
+                  This work is part of our{' '}
+                  <Link
+                    href="/services/seo-services-johannesburg"
+                    className="text-primary underline underline-offset-4"
+                  >
+                    SEO services in Johannesburg
+                  </Link>
+                  .
+                </p>
+              ) : (
+                <p className="mt-6">
+                  This project was built as part of our{' '}
+                  <Link
+                    href="/services/web-design-johannesburg"
+                    className="text-primary underline underline-offset-4"
+                  >
+                    web design in Johannesburg
+                  </Link>{' '}
+                  service.
+                </p>
+              )}
             </div>
             <div>
               <p className="mb-6">
