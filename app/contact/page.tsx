@@ -200,8 +200,9 @@ export default function ContactPage() {
               </h2>
               <p className="text-muted-foreground mb-6">
                 Based in Johannesburg, I serve clients across South Africa —
-                in person across Gauteng, and remotely everywhere else via
-                video calls, email, and shared project tools.
+                in person across Gauteng, through our Bloemfontein branch in
+                the Free State, and remotely everywhere else via video calls,
+                email, and shared project tools.
               </p>
               <div className="grid grid-cols-2 gap-3">
                 {[

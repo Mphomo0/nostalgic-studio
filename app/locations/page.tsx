@@ -145,9 +145,9 @@ export default function LocationsPage() {
               Don&apos;t See Your City?
             </h2>
             <p className="text-muted-foreground mb-8">
-              The pages above cover Gauteng, where we work in person. Everywhere
-              else in South Africa — Cape Town, Durban, Bloemfontein and beyond
-              — we work remotely, at the same fixed pricing.
+              The pages above cover Gauteng, where we work in person, and our
+              Bloemfontein branch. Everywhere else in South Africa — Cape Town,
+              Durban and beyond — we work remotely, at the same fixed pricing.
             </p>
             <div className="flex flex-wrap justify-center gap-4">
               <Link

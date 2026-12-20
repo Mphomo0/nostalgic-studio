@@ -8,6 +8,7 @@ import {
   serviceSchema,
   breadcrumbSchema,
   faqPageSchema,
+  branchSchema,
 } from '@/app/structured-data/schemas'
 import {
   WEBSITE_PRICE_RANGE,
@@ -94,6 +95,23 @@ export default async function LocationPage({ params }: { params: Promise<{ slug:
     // FAQs render as always-visible cards below, so the answers are already in
     // the HTML — this makes the same Q&A pairs machine-readable for AI engines
     // and Google's FAQ rich results.
+    // A real branch gets its own LocalBusiness entity (area only, matching
+    // its Business Profile), linked to the main organisation.
+    ...(loc.branch
+      ? [
+          branchSchema({
+            slug: loc.slug,
+            city: loc.name,
+            region: loc.province,
+            postalCode: loc.branch.postalCode,
+            telephone: loc.branch.phoneE164,
+            openingHours: loc.branch.openingHours,
+            mapsUrl: loc.branch.mapsUrl,
+            areaServed: [loc.name, ...loc.nearby],
+            priceRange: WEBSITE_PRICE_RANGE,
+          }),
+        ]
+      : []),
     ...(loc.faq.length > 0
       ? [faqPageSchema(loc.faq.map(({ q, a }) => ({ question: q, answer: a })))]
       : []),
@@ -164,8 +182,10 @@ export default async function LocationPage({ params }: { params: Promise<{ slug:
                   {loc.uniqueContent}
                 </p>
                 <p className="text-lg text-muted-foreground leading-relaxed mt-4">
-                  Packages, pricing and turnaround times are the same across
-                  Gauteng. See them on our{' '}
+                  {loc.branch
+                    ? 'Packages, pricing and turnaround times are the same as at our Gauteng studio.'
+                    : 'Packages, pricing and turnaround times are the same across Gauteng.'}{' '}
+                  See them on our{' '}
                   <Link
                     href="/services/web-design-johannesburg"
                     className="text-primary underline underline-offset-4"
@@ -184,6 +204,22 @@ export default async function LocationPage({ params }: { params: Promise<{ slug:
                       {loc.name}, {loc.province}
                     </dd>
                   </div>
+                  {loc.branch ? (
+                    <>
+                      <div>
+                        <dt className="text-sm text-muted-foreground">Branch phone</dt>
+                        <dd className="font-medium">
+                          <a href={`tel:${loc.branch.phoneE164}`} className="hover:text-primary">
+                            {loc.branch.phone}
+                          </a>
+                        </dd>
+                      </div>
+                      <div>
+                        <dt className="text-sm text-muted-foreground">Branch hours</dt>
+                        <dd className="font-medium">{loc.branch.hours}</dd>
+                      </div>
+                    </>
+                  ) : null}
                   <div>
                     <dt className="text-sm text-muted-foreground">Population</dt>
                     <dd className="font-medium">{loc.population}</dd>
@@ -292,7 +328,41 @@ export default async function LocationPage({ params }: { params: Promise<{ slug:
         <section className="py-16 bg-muted/30">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="max-w-3xl mx-auto">
-              {loc.remoteNote ? (
+              {loc.branch ? (
+                <>
+                  <h2 className="text-3xl font-bold mb-6">
+                    Our {loc.name} Branch
+                  </h2>
+                  <div className="space-y-6 text-lg text-muted-foreground">
+                    <p>
+                      Nostalgic Studio has a branch in {loc.name}, so{' '}
+                      {loc.province} businesses deal with people who know the
+                      local market. Every build targets {loc.name} and the
+                      towns around it ({loc.nearby.slice(0, 3).join(', ')}) on
+                      South African hosting, with the payment gateways your
+                      customers already use.
+                    </p>
+                    <p>
+                      Call or WhatsApp the branch on{' '}
+                      <a
+                        href={`tel:${loc.branch.phoneE164}`}
+                        className="text-primary underline underline-offset-4"
+                      >
+                        {loc.branch.phone}
+                      </a>{' '}
+                      ({loc.branch.hours}), or{' '}
+                      <a
+                        href={loc.branch.mapsUrl}
+                        className="text-primary underline underline-offset-4"
+                        rel="noopener"
+                      >
+                        find us on Google Maps
+                      </a>
+                      .
+                    </p>
+                  </div>
+                </>
+              ) : loc.remoteNote ? (
                 <>
                   <h2 className="text-3xl font-bold mb-6">
                     Working with a Johannesburg Studio from {loc.name}
@@ -407,7 +477,13 @@ export default async function LocationPage({ params }: { params: Promise<{ slug:
                 <Link href="/#pricing">See Pricing</Link>
               </Button>
               <Button asChild variant="outline" size="lg">
-                <Link href="tel:+27824483273">Call 082 448 3273</Link>
+                {loc.branch ? (
+                  <Link href={`tel:${loc.branch.phoneE164}`}>
+                    Call {loc.branch.phone}
+                  </Link>
+                ) : (
+                  <Link href="tel:+27824483273">Call 082 448 3273</Link>
+                )}
               </Button>
             </div>
           </div>

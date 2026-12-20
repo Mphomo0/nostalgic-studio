@@ -34,6 +34,54 @@ export function joziAddress() {
 }
 
 /**
+ * A staffed branch with its own Google Business Profile. Area only (no
+ * streetAddress) because the branch profile hides its street address, and the
+ * two should agree. Linked to the main organisation via parentOrganization.
+ */
+export function branchSchema(opts: {
+  slug: string
+  city: string
+  region: string
+  postalCode: string
+  telephone: string
+  openingHours: { days: string[]; opens: string; closes: string }[]
+  mapsUrl: string
+  areaServed: string[]
+  priceRange: string
+}) {
+  const url = `${BASE_URL}/locations/${opts.slug}`
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'ProfessionalService',
+    '@id': `${url}#branch`,
+    name: 'Nostalgic Studio',
+    parentOrganization: orgRef(),
+    url,
+    telephone: opts.telephone,
+    hasMap: opts.mapsUrl,
+    priceRange: opts.priceRange,
+    image: `${BASE_URL}/images/og-image.jpg`,
+    address: {
+      '@type': 'PostalAddress',
+      addressLocality: opts.city,
+      addressRegion: opts.region,
+      postalCode: opts.postalCode,
+      addressCountry: 'ZA',
+    },
+    areaServed: opts.areaServed.map((name) => ({
+      '@type': 'City',
+      name: `${name}, South Africa`,
+    })),
+    openingHoursSpecification: opts.openingHours.map((h) => ({
+      '@type': 'OpeningHoursSpecification',
+      dayOfWeek: h.days,
+      opens: h.opens,
+      closes: h.closes,
+    })),
+  }
+}
+
+/**
  * ProfessionalService entity for the business. Rendered on the homepage only;
  * other pages link to it via bizRef(). Review/AggregateRating markup is
  * intentionally omitted — self-serving reviews violate Google's guidelines.

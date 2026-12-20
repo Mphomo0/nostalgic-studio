@@ -41,10 +41,10 @@ const nextConfig: NextConfig = {
         destination: '/services/web-design-johannesburg',
         permanent: true,
       },
-      // Consolidated 2026-08: the Cape Town, Durban and Bloemfontein pages
-      // disclosed that we serve those cities remotely and then argued for
-      // hiring a local agency. Replaced by one honest nationwide page rather
-      // than three self-contradicting ones.
+      // Consolidated 2026-08: the Cape Town and Durban pages disclosed that we
+      // serve those cities remotely and then argued for hiring a local agency.
+      // Replaced by one honest nationwide page. Bloemfontein came back in
+      // 2026-12 as a real branch page (it has its own Business Profile).
       {
         source: '/locations/cape-town',
         destination: '/locations/south-africa',
@@ -55,17 +55,18 @@ const nextConfig: NextConfig = {
         destination: '/locations/south-africa',
         permanent: true,
       },
-      {
-        source: '/locations/bloemfontein',
-        destination: '/locations/south-africa',
-        permanent: true,
-      },
       // Short link for review requests (WhatsApp, email, invoices). Temporary
       // so we can repoint it if the Business Profile place id ever changes.
       {
         source: '/review',
         destination:
           'https://search.google.com/local/writereview?placeid=ChIJWQa4BqBulR4Rk23uws5pD5k',
+        permanent: false,
+      },
+      {
+        source: '/review/bloemfontein',
+        destination:
+          'https://search.google.com/local/writereview?placeid=ChIJcTeF-P3Fjx4R0Q6IPf_7KE8',
         permanent: false,
       },
     ]

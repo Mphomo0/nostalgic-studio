@@ -13,7 +13,7 @@ export const dynamic = 'force-static'
 
 const TITLE = 'Remote Web Design Across South Africa'
 const DESC =
-  'Johannesburg studio working remotely with businesses in Cape Town, Durban, Bloemfontein and beyond. Same fixed pricing, same local SEO targeting.'
+  'Johannesburg studio working remotely with businesses in Cape Town, Durban, Gqeberha and beyond. Same fixed pricing, same local SEO targeting.'
 const URL = 'https://www.nostalgic-studio.co.za/locations/south-africa'
 
 export const metadata: Metadata = {
@@ -49,7 +49,7 @@ export const metadata: Metadata = {
 }
 
 // Regions we serve remotely. These replace the former per-city pages
-// (/locations/cape-town, /locations/durban, /locations/bloemfontein), which
+// (/locations/cape-town, /locations/durban; Bloemfontein is now a branch page), which
 // argued for hiring a local agency on pages that also disclosed we are not
 // local. One honest page beats three that contradict themselves.
 const regions = [
@@ -62,11 +62,6 @@ const regions = [
     name: 'Durban & KwaZulu-Natal',
     areas: 'Umhlanga, La Lucia, Ballito, Westville, Berea',
     body: 'A port city serving a mix of local customers, international visitors and B2B clients. Tourism and hospitality businesses need booking flows that work on a phone with patchy signal; logistics and manufacturing firms need credible B2B sites. Both depend on fast pages on South African networks.',
-  },
-  {
-    name: 'Bloemfontein & the Free State',
-    areas: 'Langenhoven Park, Brandwag, Fichardt Park, Heuwelsig',
-    body: 'The judicial capital, where business runs on trust and personal relationships. Legal practices, training providers and agri businesses need sites that read as established and credible rather than clever. We built the Tanosa Group site for a Bloemfontein consultancy on exactly that brief.',
   },
 ]
 
@@ -89,7 +84,7 @@ const faqs = [
   },
   {
     q: 'Which parts of South Africa do you work with?',
-    a: 'All of it. We are based in Midrand and work in person across Gauteng — Johannesburg, Sandton, Pretoria, Centurion and surrounds. Everywhere else in the country we work remotely, including Cape Town, Durban, Bloemfontein, Gqeberha, East London and Polokwane.',
+    a: 'All of it. We are based in Midrand and work in person across Gauteng — Johannesburg, Sandton, Pretoria, Centurion and surrounds — and we have a branch in Bloemfontein for the Free State. Everywhere else in the country we work remotely, including Cape Town, Durban, Gqeberha, East London and Polokwane.',
   },
 ]
 
@@ -210,7 +205,15 @@ export default function RemoteSouthAfricaPage() {
             </h2>
             <p className="text-lg text-muted-foreground text-center mb-12 max-w-2xl mx-auto">
               We work with businesses anywhere in South Africa. These are the
-              markets we see most often outside Gauteng.
+              markets we see most often outside Gauteng. In the Free State, see
+              our{' '}
+              <Link
+                href="/locations/bloemfontein"
+                className="text-primary underline underline-offset-4"
+              >
+                Bloemfontein branch
+              </Link>
+              .
             </p>
             <div className="space-y-6">
               {regions.map((r) => (

@@ -20,6 +20,21 @@ export interface LocationInfo {
     slug: string
     description: string
   }
+  /**
+   * A staffed branch with its own Google Business Profile. Area only, no
+   * street address: the branch listing hides its address too, so the page and
+   * the profile agree.
+   */
+  branch?: {
+    phone: string
+    /** E.164 for tel: links and schema */
+    phoneE164: string
+    hours: string
+    openingHours: { days: string[]; opens: string; closes: string }[]
+    postalCode: string
+    mapsUrl: string
+    reviewPath: string
+  }
 }
 
 export const locations: LocationInfo[] = [
@@ -397,6 +412,65 @@ export const locations: LocationInfo[] = [
       slug: 'didee-holdings',
       description:
         'A 2-week website redesign for a Centurion-based construction and civil engineering company, indexed for 12+ search terms from launch.',
+    },
+  },
+  {
+    slug: 'bloemfontein',
+    name: 'Bloemfontein',
+    province: 'Free State',
+    titleTag: 'Web Design Bloemfontein | Free State Branch',
+    metaDescription:
+      'Web design and SEO from our Bloemfontein branch, serving Mangaung, Botshabelo and Thaba Nchu. Fast, mobile-first sites from R3,500. Call 079 367 6883.',
+    description:
+      'Bloemfontein is the judicial capital of South Africa and the business centre of the Free State. Our Bloemfontein branch builds websites and runs local SEO for businesses across Mangaung, Botshabelo and Thaba Nchu.',
+    population: '811,000+ (Mangaung Metro)',
+    businessHub: 'Bloemfontein CBD, Westdene, Brandwag',
+    nearby: ['Mangaung', 'Botshabelo', 'Thaba Nchu', 'Tweespruit'],
+    localBusinesses: [
+      'Accounting and consulting firms',
+      'Law firms and legal practices',
+      'Training providers and colleges',
+      'Agricultural and agri-services businesses',
+      'Construction and trade businesses',
+      'Retail and township businesses',
+    ],
+    uniqueContent:
+      'Business in Bloemfontein runs on trust and word of mouth. Clients ask around before they call, then check Google to see if you look established. That second step is where most Free State businesses lose work: no Google Business Profile, a slow site that breaks on a phone, or no site at all. Our Bloemfontein branch fixes that for businesses across Mangaung, Botshabelo and Thaba Nchu. We build fast, mobile-first websites that make it easy to call or WhatsApp you, set up and improve your Google Business Profile so you show on the map for local searches, and write pages around the services people in the Free State actually search for. Tanosa Group, a Bloemfontein accounting and consulting firm, and Sozim, a Bloemfontein training provider, both came to us for exactly this.',
+    faq: [
+      {
+        q: 'Do you have a branch in Bloemfontein?',
+        a: 'Yes. Nostalgic Studio has a Bloemfontein branch serving Mangaung, Botshabelo, Thaba Nchu and Tweespruit. Call or WhatsApp the branch on 079 367 6883, Monday to Friday 8am to 5pm and Saturday 8am to 1pm.',
+      },
+      {
+        q: 'How much does a website cost in Bloemfontein?',
+        a: 'The same as in Gauteng. Starter websites are from R3,500, most business websites are R10,000 to R25,000, and online stores are R15,000 to R50,000. You get a fixed quote in writing before any work starts.',
+      },
+      {
+        q: 'Can you help my business show up on Google Maps in Bloemfontein?',
+        a: 'Yes. We set up or clean up your Google Business Profile, choose the right categories and services, add real photos, and help you collect reviews from customers. That is usually the fastest way for a Free State business to start getting calls from Google.',
+      },
+      {
+        q: 'Do you work with businesses in Botshabelo and Thaba Nchu?',
+        a: 'Yes. We work with businesses across the Mangaung Metro, including Botshabelo, Thaba Nchu and Tweespruit, and build local SEO around the town your customers search from.',
+      },
+    ],
+    localCaseStudy: {
+      title: 'Tanosa Group Website',
+      slug: 'tanosa-group-case-study',
+      description:
+        'A one-week website rebuild for a Bloemfontein accounting and consulting firm, turning a basic site into one that qualifies and converts high-intent clients.',
+    },
+    branch: {
+      phone: '079 367 6883',
+      phoneE164: '+27793676883',
+      hours: 'Mon to Fri 8am to 5pm, Sat 8am to 1pm',
+      openingHours: [
+        { days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], opens: '08:00', closes: '17:00' },
+        { days: ['Saturday'], opens: '08:00', closes: '13:00' },
+      ],
+      postalCode: '9323',
+      mapsUrl: 'https://maps.google.com/maps?cid=5704086001732292305',
+      reviewPath: '/review/bloemfontein',
     },
   },
 ]
