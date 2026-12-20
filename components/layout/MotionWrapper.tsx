@@ -15,9 +15,13 @@ export default function MotionWrapper({
   className,
 }: MotionWrapperProps) {
   return (
+    // Slide only, no fade: an opacity-0 start is server-rendered too, so
+    // everything inside stayed invisible until hydration and Lighthouse
+    // measured ~2 s of LCP render delay on the service pages. A transform
+    // still animates but the text paints on first render.
     <m.div
-      initial={{ opacity: 0, y: 20 }}
-      whileInView={{ opacity: 1, y: 0 }}
+      initial={{ y: 20 }}
+      whileInView={{ y: 0 }}
       viewport={{ once: true }}
       transition={{ delay }}
       className={className}

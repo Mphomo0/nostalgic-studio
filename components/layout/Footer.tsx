@@ -104,7 +104,7 @@ const Footer = () => {
 
           {/* Navigation */}
           <div>
-            <h4 className="text-foreground font-semibold mb-6">Navigation</h4>
+            <h2 className="text-base text-foreground font-semibold mb-6">Navigation</h2>
             <ul className="space-y-3">
               {footerLinks.navigation.map((link) => (
                 <li key={link.path}>
@@ -121,7 +121,7 @@ const Footer = () => {
 
           {/* Services */}
           <div>
-            <h4 className="text-foreground font-semibold mb-6">Services</h4>
+            <h2 className="text-base text-foreground font-semibold mb-6">Services</h2>
             <ul className="space-y-3">
               {footerLinks.services.map((link) => (
                 <li key={link.path}>
@@ -138,7 +138,7 @@ const Footer = () => {
 
           {/* Industries */}
           <div>
-            <h4 className="text-foreground font-semibold mb-6">Industries</h4>
+            <h2 className="text-base text-foreground font-semibold mb-6">Industries</h2>
             <ul className="space-y-3">
               {footerLinks.industries.map((link) => (
                 <li key={link.path}>
@@ -155,11 +155,11 @@ const Footer = () => {
 
           {/* Locations */}
           <div>
-            <h4 className="text-foreground font-semibold mb-6">
+            <h2 className="text-base text-foreground font-semibold mb-6">
               <Link href="/locations" className="hover:text-primary transition-colors">
                 Locations
               </Link>
-            </h4>
+            </h2>
             <ul className="space-y-3">
               {footerLinks.locations.map((link) => (
                 <li key={link.path}>
@@ -176,9 +176,9 @@ const Footer = () => {
 
           {/* CTA */}
           <div>
-            <h4 className="text-foreground font-semibold mb-6">
+            <h2 className="text-base text-foreground font-semibold mb-6">
               Get a Free Website Review
-            </h4>
+            </h2>
             <p className="text-muted-foreground text-sm mb-6">
               Ready to bring your vision to life? Let&apos;s create something
               amazing together.
@@ -197,7 +197,7 @@ const Footer = () => {
           <p className="text-muted-foreground text-sm">
             © {currentYear} Nostalgic Studio. All rights reserved.
             <span className="mx-2 hidden md:inline opacity-30">|</span>
-            <span className="block md:inline mt-1 md:mt-0 font-medium opacity-80 uppercase tracking-tighter text-[10px]">
+            <span className="block md:inline mt-1 md:mt-0 font-medium uppercase tracking-tighter text-[10px]">
               Last Updated: {lastUpdated}
             </span>
           </p>
